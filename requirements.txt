@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlmodel
+sqlalchemy
+pydantic
+python-multipart
+jinja2
+aiofiles
+typing_extensions
